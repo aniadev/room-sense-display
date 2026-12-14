@@ -1,0 +1,598 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T04:24:35.409Z",
+  "title": "Design System: Room Sense Display",
+  "extensions": {
+    "colorMeta": {
+      "sky": {
+        "role": "neutral",
+        "displayName": "Pale Sky",
+        "canonical": "hsl(194 58% 84%)",
+        "tonalRamp": [
+          "oklch(15% 0.018 218)",
+          "oklch(27% 0.029 218)",
+          "oklch(38% 0.037 218)",
+          "oklch(50% 0.041 218)",
+          "oklch(61% 0.041 218)",
+          "oklch(73% 0.035 218)",
+          "oklch(84% 0.022 218)",
+          "oklch(95% 0.009 218)"
+        ]
+      },
+      "ridge": {
+        "role": "primary",
+        "displayName": "Coral Ridge",
+        "canonical": "hsl(6 79% 60%)",
+        "tonalRamp": [
+          "oklch(15% 0.082 29)",
+          "oklch(27% 0.128 29)",
+          "oklch(38% 0.164 29)",
+          "oklch(50% 0.183 29)",
+          "oklch(61% 0.183 29)",
+          "oklch(73% 0.155 29)",
+          "oklch(84% 0.100 29)",
+          "oklch(95% 0.040 29)"
+        ]
+      },
+      "foothill": {
+        "role": "primary",
+        "displayName": "Foothill",
+        "canonical": "hsl(353 54% 50%)",
+        "tonalRamp": [
+          "oklch(15% 0.078 18)",
+          "oklch(27% 0.121 18)",
+          "oklch(38% 0.156 18)",
+          "oklch(50% 0.173 18)",
+          "oklch(61% 0.173 18)",
+          "oklch(73% 0.147 18)",
+          "oklch(84% 0.095 18)",
+          "oklch(95% 0.038 18)"
+        ]
+      },
+      "water": {
+        "role": "secondary",
+        "displayName": "Ultramarine Water",
+        "canonical": "hsl(224 66% 36%)",
+        "tonalRamp": [
+          "oklch(15% 0.068 265)",
+          "oklch(27% 0.105 265)",
+          "oklch(38% 0.136 265)",
+          "oklch(50% 0.151 265)",
+          "oklch(61% 0.151 265)",
+          "oklch(73% 0.128 265)",
+          "oklch(84% 0.083 265)",
+          "oklch(95% 0.033 265)"
+        ]
+      },
+      "sun": {
+        "role": "tertiary",
+        "displayName": "Sun",
+        "canonical": "hsl(47 100% 62%)",
+        "tonalRamp": [
+          "oklch(15% 0.074 93)",
+          "oklch(27% 0.115 93)",
+          "oklch(38% 0.148 93)",
+          "oklch(50% 0.164 93)",
+          "oklch(61% 0.164 93)",
+          "oklch(73% 0.140 93)",
+          "oklch(84% 0.090 93)",
+          "oklch(95% 0.036 93)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Navy Ink",
+        "canonical": "hsl(222 48% 16%)",
+        "tonalRamp": [
+          "oklch(15% 0.025 265)",
+          "oklch(27% 0.038 265)",
+          "oklch(38% 0.049 265)",
+          "oklch(50% 0.055 265)",
+          "oklch(61% 0.055 265)",
+          "oklch(73% 0.046 265)",
+          "oklch(84% 0.030 265)",
+          "oklch(95% 0.012 265)"
+        ]
+      },
+      "on-water": {
+        "role": "secondary",
+        "displayName": "On Water",
+        "canonical": "hsl(0 0% 100%)",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(27% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(50% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(73% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "primary-foreground": {
+        "role": "neutral",
+        "displayName": "On Ink",
+        "canonical": "hsl(195 60% 94%)",
+        "tonalRamp": [
+          "oklch(15% 0.007 220)",
+          "oklch(27% 0.011 220)",
+          "oklch(38% 0.014 220)",
+          "oklch(50% 0.016 220)",
+          "oklch(61% 0.016 220)",
+          "oklch(73% 0.013 220)",
+          "oklch(84% 0.009 220)",
+          "oklch(95% 0.003 220)"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "hsl(195 60% 94%)",
+        "tonalRamp": [
+          "oklch(15% 0.007 220)",
+          "oklch(27% 0.011 220)",
+          "oklch(38% 0.014 220)",
+          "oklch(50% 0.016 220)",
+          "oklch(61% 0.016 220)",
+          "oklch(73% 0.013 220)",
+          "oklch(84% 0.009 220)",
+          "oklch(95% 0.003 220)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Panel Control",
+        "canonical": "hsl(194 45% 88%)",
+        "tonalRamp": [
+          "oklch(15% 0.011 218)",
+          "oklch(27% 0.017 218)",
+          "oklch(38% 0.022 218)",
+          "oklch(50% 0.024 218)",
+          "oklch(61% 0.024 218)",
+          "oklch(73% 0.020 218)",
+          "oklch(84% 0.013 218)",
+          "oklch(95% 0.005 218)"
+        ]
+      },
+      "muted-foreground": {
+        "role": "neutral",
+        "displayName": "Panel Label",
+        "canonical": "hsl(222 30% 32%)",
+        "tonalRamp": [
+          "oklch(15% 0.027 266)",
+          "oklch(27% 0.043 266)",
+          "oklch(38% 0.055 266)",
+          "oklch(50% 0.061 266)",
+          "oklch(61% 0.061 266)",
+          "oklch(73% 0.052 266)",
+          "oklch(84% 0.034 266)",
+          "oklch(95% 0.013 266)"
+        ]
+      },
+      "accent": {
+        "role": "neutral",
+        "displayName": "Panel Control Hover",
+        "canonical": "hsl(194 45% 76%)",
+        "tonalRamp": [
+          "oklch(15% 0.022 218)",
+          "oklch(27% 0.033 218)",
+          "oklch(38% 0.043 218)",
+          "oklch(50% 0.048 218)",
+          "oklch(61% 0.048 218)",
+          "oklch(73% 0.041 218)",
+          "oklch(84% 0.026 218)",
+          "oklch(95% 0.011 218)"
+        ]
+      },
+      "sky-night": {
+        "role": "neutral",
+        "displayName": "Pale Sky (Night)",
+        "canonical": "hsl(229 50% 17%)",
+        "tonalRamp": [
+          "oklch(15% 0.030 271)",
+          "oklch(27% 0.047 271)",
+          "oklch(38% 0.061 271)",
+          "oklch(50% 0.068 271)",
+          "oklch(61% 0.068 271)",
+          "oklch(73% 0.057 271)",
+          "oklch(84% 0.037 271)",
+          "oklch(95% 0.015 271)"
+        ]
+      },
+      "ridge-night": {
+        "role": "primary",
+        "displayName": "Coral Ridge (Night)",
+        "canonical": "hsl(350 45% 38%)",
+        "tonalRamp": [
+          "oklch(15% 0.053 13)",
+          "oklch(27% 0.083 13)",
+          "oklch(38% 0.107 13)",
+          "oklch(50% 0.119 13)",
+          "oklch(61% 0.119 13)",
+          "oklch(73% 0.101 13)",
+          "oklch(84% 0.065 13)",
+          "oklch(95% 0.026 13)"
+        ]
+      },
+      "foothill-night": {
+        "role": "primary",
+        "displayName": "Foothill (Night)",
+        "canonical": "hsl(344 47% 25%)",
+        "tonalRamp": [
+          "oklch(15% 0.040 6)",
+          "oklch(27% 0.062 6)",
+          "oklch(38% 0.080 6)",
+          "oklch(50% 0.089 6)",
+          "oklch(61% 0.089 6)",
+          "oklch(73% 0.075 6)",
+          "oklch(84% 0.049 6)",
+          "oklch(95% 0.020 6)"
+        ]
+      },
+      "water-night": {
+        "role": "secondary",
+        "displayName": "Ultramarine Water (Night)",
+        "canonical": "hsl(226 62% 24%)",
+        "tonalRamp": [
+          "oklch(15% 0.047 267)",
+          "oklch(27% 0.074 267)",
+          "oklch(38% 0.095 267)",
+          "oklch(50% 0.105 267)",
+          "oklch(61% 0.105 267)",
+          "oklch(73% 0.090 267)",
+          "oklch(84% 0.058 267)",
+          "oklch(95% 0.023 267)"
+        ]
+      },
+      "sun-night": {
+        "role": "tertiary",
+        "displayName": "Sun (Night)",
+        "canonical": "hsl(45 62% 82%)",
+        "tonalRamp": [
+          "oklch(15% 0.026 92)",
+          "oklch(27% 0.041 92)",
+          "oklch(38% 0.052 92)",
+          "oklch(50% 0.058 92)",
+          "oklch(61% 0.058 92)",
+          "oklch(73% 0.049 92)",
+          "oklch(84% 0.032 92)",
+          "oklch(95% 0.013 92)"
+        ]
+      },
+      "ink-night": {
+        "role": "neutral",
+        "displayName": "Navy Ink (Night)",
+        "canonical": "hsl(44 60% 91%)",
+        "tonalRamp": [
+          "oklch(15% 0.013 90)",
+          "oklch(27% 0.019 90)",
+          "oklch(38% 0.025 90)",
+          "oklch(50% 0.028 90)",
+          "oklch(61% 0.028 90)",
+          "oklch(73% 0.024 90)",
+          "oklch(84% 0.015 90)",
+          "oklch(95% 0.006 90)"
+        ]
+      },
+      "on-water-night": {
+        "role": "secondary",
+        "displayName": "On Water (Night)",
+        "canonical": "hsl(44 60% 91%)",
+        "tonalRamp": [
+          "oklch(15% 0.013 90)",
+          "oklch(27% 0.019 90)",
+          "oklch(38% 0.025 90)",
+          "oklch(50% 0.028 90)",
+          "oklch(61% 0.028 90)",
+          "oklch(73% 0.024 90)",
+          "oklch(84% 0.015 90)",
+          "oklch(95% 0.006 90)"
+        ]
+      },
+      "primary-foreground-night": {
+        "role": "neutral",
+        "displayName": "On Ink (Night)",
+        "canonical": "hsl(229 50% 17%)",
+        "tonalRamp": [
+          "oklch(15% 0.030 271)",
+          "oklch(27% 0.047 271)",
+          "oklch(38% 0.061 271)",
+          "oklch(50% 0.068 271)",
+          "oklch(61% 0.068 271)",
+          "oklch(73% 0.057 271)",
+          "oklch(84% 0.037 271)",
+          "oklch(95% 0.015 271)"
+        ]
+      },
+      "card-night": {
+        "role": "neutral",
+        "displayName": "Panel (Night)",
+        "canonical": "hsl(229 42% 23%)",
+        "tonalRamp": [
+          "oklch(15% 0.033 272)",
+          "oklch(27% 0.051 272)",
+          "oklch(38% 0.066 272)",
+          "oklch(50% 0.073 272)",
+          "oklch(61% 0.073 272)",
+          "oklch(73% 0.062 272)",
+          "oklch(84% 0.040 272)",
+          "oklch(95% 0.016 272)"
+        ]
+      },
+      "muted-night": {
+        "role": "neutral",
+        "displayName": "Panel Control (Night)",
+        "canonical": "hsl(229 36% 28%)",
+        "tonalRamp": [
+          "oklch(15% 0.033 272)",
+          "oklch(27% 0.052 272)",
+          "oklch(38% 0.067 272)",
+          "oklch(50% 0.074 272)",
+          "oklch(61% 0.074 272)",
+          "oklch(73% 0.063 272)",
+          "oklch(84% 0.041 272)",
+          "oklch(95% 0.016 272)"
+        ]
+      },
+      "muted-foreground-night": {
+        "role": "neutral",
+        "displayName": "Panel Label (Night)",
+        "canonical": "hsl(226 36% 78%)",
+        "tonalRamp": [
+          "oklch(15% 0.020 272)",
+          "oklch(27% 0.032 272)",
+          "oklch(38% 0.041 272)",
+          "oklch(50% 0.045 272)",
+          "oklch(61% 0.045 272)",
+          "oklch(73% 0.038 272)",
+          "oklch(84% 0.025 272)",
+          "oklch(95% 0.010 272)"
+        ]
+      },
+      "accent-night": {
+        "role": "neutral",
+        "displayName": "Panel Control Hover (Night)",
+        "canonical": "hsl(229 34% 32%)",
+        "tonalRamp": [
+          "oklch(15% 0.035 273)",
+          "oklch(27% 0.055 273)",
+          "oklch(38% 0.070 273)",
+          "oklch(50% 0.078 273)",
+          "oklch(61% 0.078 273)",
+          "oklch(73% 0.067 273)",
+          "oklch(84% 0.043 273)",
+          "oklch(95% 0.017 273)"
+        ]
+      },
+      "marker": {
+        "role": "tertiary",
+        "displayName": "Marker",
+        "canonical": "hsl(6 79% 60%)",
+        "tonalRamp": [
+          "oklch(15% 0.082 29)",
+          "oklch(27% 0.128 29)",
+          "oklch(38% 0.164 29)",
+          "oklch(50% 0.183 29)",
+          "oklch(61% 0.183 29)",
+          "oklch(73% 0.155 29)",
+          "oklch(84% 0.100 29)",
+          "oklch(95% 0.040 29)"
+        ]
+      },
+      "marker-night": {
+        "role": "tertiary",
+        "displayName": "Marker (Night)",
+        "canonical": "hsl(12 84% 68%)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Nhiệt độ hiện tại."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Độ ẩm hiện tại."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Tên phòng."
+      },
+      "measure": {
+        "displayName": "Measure",
+        "purpose": "Tên số đo."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Trung bình, cao nhất, thấp nhất."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Nút và nhãn khi kéo xem lại."
+      },
+      "axis": {
+        "displayName": "Axis",
+        "purpose": "Mốc thời gian."
+      },
+      "scale": {
+        "displayName": "Scale",
+        "purpose": "Nhãn trục giá trị."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "scene-morph",
+        "value": "600ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Núi và nước biến đổi khi đổi dữ liệu; tắt khi giảm chuyển động."
+      },
+      {
+        "name": "sun-travel",
+        "value": "180ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Mặt trời di chuyển, mọc và lặn; tắt khi giảm chuyển động."
+      },
+      {
+        "name": "panel-in",
+        "value": "220ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Bảng chi tiết trượt vào 2rem; tắt khi giảm chuyển động."
+      },
+      {
+        "name": "control-state",
+        "value": "180ms ease-out",
+        "purpose": "Đổi màu nút chọn khoảng thời gian và lựa chọn trong bảng chi tiết."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "portrait",
+        "value": "(max-width: 1023px) and (orientation: portrait)"
+      },
+      {
+        "name": "portrait-tablet",
+        "value": "(min-width: 600px) and (max-width: 1023px) and (orientation: portrait)"
+      },
+      {
+        "name": "portrait-phone",
+        "value": "(max-width: 599px) and (orientation: portrait)"
+      },
+      {
+        "name": "portrait-narrow",
+        "value": "(max-width: 379px) and (orientation: portrait)"
+      },
+      {
+        "name": "portrait-small",
+        "value": "(max-height: 740px) and (max-width: 520px) and (orientation: portrait)"
+      },
+      {
+        "name": "landscape-phone",
+        "value": "(max-height: 520px) and (orientation: landscape)"
+      },
+      {
+        "name": "sm",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Range Pills",
+      "kind": "chip",
+      "refersTo": "range-pill",
+      "description": "Chọn khoảng thời gian, đặt trên nền trời.",
+      "html": "<div class=\"ds-range\" role=\"group\" aria-label=\"Time range\"><button type=\"button\" aria-pressed=\"false\">6H</button><button type=\"button\" aria-pressed=\"true\">1D</button><button type=\"button\" aria-pressed=\"false\">1W</button></div>",
+      "css": ".ds-range{display:inline-flex;padding:8px;background:hsl(var(--sky));}.ds-range button{font-family:'Bricolage Grotesque',system-ui,sans-serif;min-width:3.25rem;min-height:44px;padding:0 .875rem;border:0;border-radius:999px;background:transparent;font-size:1.125rem;font-weight:600;white-space:nowrap;color:hsl(var(--ink));cursor:pointer;transition:background-color 180ms ease-out,color 180ms ease-out;}.ds-range button:hover{background:color-mix(in srgb,hsl(var(--ink)) 14%,transparent);}.ds-range button:active{background:color-mix(in srgb,hsl(var(--ink)) 24%,transparent);}.ds-range button[aria-pressed=true]{background:hsl(var(--ink));color:hsl(var(--sky));}.ds-range button:focus-visible{outline:3px solid hsl(var(--ink));outline-offset:2px;}"
+    },
+    {
+      "name": "Range Pills On Water",
+      "kind": "chip",
+      "refersTo": "range-pill-on-water",
+      "description": "Cùng bộ nút khi nằm trên mặt nước, dùng ở màn hình dọc đến 1023px.",
+      "html": "<div class=\"ds-range-water\" role=\"group\" aria-label=\"Time range\"><button type=\"button\" aria-pressed=\"false\">6H</button><button type=\"button\" aria-pressed=\"true\">1D</button><button type=\"button\" aria-pressed=\"false\">1W</button></div>",
+      "css": ".ds-range-water{display:inline-flex;padding:8px;background:hsl(var(--water));}.ds-range-water button{font-family:'Bricolage Grotesque',system-ui,sans-serif;min-width:3.25rem;min-height:44px;padding:0 .875rem;border:0;border-radius:999px;background:transparent;font-size:1.125rem;font-weight:600;white-space:nowrap;color:hsl(var(--on-water));cursor:pointer;transition:background-color 180ms ease-out,color 180ms ease-out;}.ds-range-water button:hover{background:color-mix(in srgb,hsl(var(--on-water)) 14%,transparent);}.ds-range-water button:active{background:color-mix(in srgb,hsl(var(--on-water)) 24%,transparent);}.ds-range-water button[aria-pressed=true]{background:hsl(var(--on-water));color:hsl(var(--water));}.ds-range-water button:focus-visible{outline:3px solid hsl(var(--on-water));outline-offset:2px;}"
+    },
+    {
+      "name": "Solid Button",
+      "kind": "button",
+      "refersTo": "solid-button",
+      "description": "Hành động chính duy nhất khi có lỗi.",
+      "html": "<button type=\"button\" class=\"ds-solid\">Try again</button>",
+      "css": ".ds-solid{font-family:'Bricolage Grotesque',system-ui,sans-serif;min-height:3rem;padding:0 1.5rem;border:0;border-radius:999px;background:hsl(var(--ink));color:hsl(var(--primary-foreground));font-size:1.125rem;font-weight:600;cursor:pointer;transition:background-color 200ms cubic-bezier(.4,0,.2,1);}.ds-solid:hover{background:hsl(var(--ink) / .85);}.ds-solid:active{background:hsl(var(--ink) / .75);}.ds-solid:focus-visible{outline:3px solid hsl(var(--ink));outline-offset:2px;}"
+    },
+    {
+      "name": "Icon Button",
+      "kind": "button",
+      "refersTo": "icon-button",
+      "description": "Mở bảng chi tiết cảm biến.",
+      "html": "<button type=\"button\" class=\"ds-icon\" aria-label=\"Sensor details\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 16v-4M12 8h.01\"/></svg></button>",
+      "css": ".ds-icon{display:grid;place-items:center;width:2.75rem;height:2.75rem;padding:0;border:0;border-radius:999px;background:transparent;color:hsl(var(--ink));cursor:pointer;transition:background-color 200ms cubic-bezier(.4,0,.2,1);}.ds-icon:hover{background:hsl(var(--ink) / .15);}.ds-icon:active{background:hsl(var(--ink) / .25);}.ds-icon:focus-visible{outline:3px solid hsl(var(--ink));outline-offset:2px;}"
+    },
+    {
+      "name": "Choice Group",
+      "kind": "input",
+      "refersTo": "choice",
+      "description": "Nhóm radio trong bảng chi tiết: bản ngày/đêm và ngôn ngữ.",
+      "html": "<div class=\"ds-choices\" role=\"radiogroup\" aria-label=\"Appearance\"><label class=\"ds-choice\"><input type=\"radio\" name=\"ds-appearance\" checked>Auto</label><label class=\"ds-choice\"><input type=\"radio\" name=\"ds-appearance\">Day</label><label class=\"ds-choice\"><input type=\"radio\" name=\"ds-appearance\">Night</label></div>",
+      "css": ".ds-choices{display:flex;gap:.25rem;width:22rem;max-width:100%;}.ds-choice{font-family:'Bricolage Grotesque',system-ui,sans-serif;position:relative;display:flex;flex:1;min-height:48px;align-items:center;justify-content:center;border-radius:999px;background:hsl(var(--muted));color:hsl(var(--ink));font-size:1.0625rem;font-weight:600;cursor:pointer;transition:background-color 180ms ease-out;}.ds-choice input{position:absolute;width:1px;height:1px;margin:-1px;opacity:0;}.ds-choice:hover,.ds-choice:active{background:hsl(var(--accent));}.ds-choice:has(:checked){background:hsl(var(--ink));color:hsl(var(--primary-foreground));}.ds-choice:has(:focus-visible){outline:3px solid hsl(var(--ink));outline-offset:2px;}"
+    },
+    {
+      "name": "Scrub Label",
+      "kind": "custom",
+      "refersTo": "scrub-label",
+      "description": "Giờ, nhiệt độ và độ ẩm tại thời điểm đang kéo tới.",
+      "html": "<div class=\"ds-scrub\"><span>18:28</span><b>29.1°C</b><b>58%</b></div>",
+      "css": ".ds-scrub{font-family:'Bricolage Grotesque',system-ui,sans-serif;display:inline-flex;gap:.75rem;padding:.5rem 1rem;border-radius:999px;background:hsl(var(--ink));color:hsl(var(--primary-foreground));font-size:1.125rem;line-height:1.75rem;white-space:nowrap;font-variant-numeric:tabular-nums;}.ds-scrub b{font-weight:600;}"
+    },
+    {
+      "name": "Scale Labels",
+      "kind": "custom",
+      "refersTo": "scale-temperature",
+      "description": "Nhãn trục giá trị; nền theo đúng dải của số đo.",
+      "html": "<div class=\"ds-scale\"><span class=\"ds-scale-t\">30°</span><span class=\"ds-scale-h\">60%</span></div>",
+      "css": ".ds-scale{display:inline-flex;gap:.5rem;padding:.5rem;background:hsl(var(--foothill));}.ds-scale span{font-family:'Bricolage Grotesque',system-ui,sans-serif;padding:.0625rem .3125rem;border-radius:.375rem;font-size:clamp(.875rem,1.7svh,1.25rem);font-weight:600;line-height:1.25;font-variant-numeric:tabular-nums;}.ds-scale-t{background:hsl(var(--sky));color:hsl(var(--ink));}.ds-scale-h{background:hsl(var(--water));color:hsl(var(--on-water));}"
+    },
+    {
+      "name": "Room Scene",
+      "kind": "custom",
+      "description": "Cảnh rút gọn: mặt trời sau núi, chân núi là mảng tô bóng phủ lên đường lưới nhiệt độ, mặt nước ở trước, hai mép kéo phẳng. Đường cong chỉ minh hoạ, không phải số đo.",
+      "html": "<svg class=\"ds-scene\" viewBox=\"0 0 320 180\" role=\"img\" aria-label=\"Minh hoạ các lớp của cảnh\"><circle class=\"ds-sun\" cx=\"280\" cy=\"62\" r=\"22\"/><path class=\"ds-ridge\" d=\"M0 100H24C70 96 95 58 140 60S230 70 298 68H320V180H0Z\"/><path class=\"ds-grid\" d=\"M0 70H320M0 92H320\"/><path class=\"ds-foothill\" d=\"M0 136H24C100 130 130 117 180 115S270 119 320 119V180H0Z\"/><path class=\"ds-water\" d=\"M0 152H24C100 138 190 133 298 132H320V180H0Z\"/></svg>",
+      "css": ".ds-scene{display:block;width:100%;max-width:40rem;background:hsl(var(--sky));}.ds-sun{fill:hsl(var(--sun));}.ds-ridge{fill:hsl(var(--ridge));}.ds-foothill{fill:hsl(var(--foothill));}.ds-grid{fill:none;stroke:hsl(var(--ink));stroke-opacity:.2;}.ds-water{fill:hsl(var(--water));}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Landscape Print",
+    "overview": "Một ngày của căn phòng là một bức tranh phong cảnh in lụa treo trên tường: nhiệt độ là dãy núi, độ ẩm là mặt nước phía trước, mặt trời đứng ở số đo mới nhất. Bức tranh chiếm toàn bộ màn hình và chính là biểu đồ, không phải hình trang trí đặt sau biểu đồ. Chữ được đặt thẳng lên nền trời và mặt nước.\n\nCác lớp màu phẳng, mép sắc, không có chuyển sắc hay bóng đổ. Số đo hiện tại lớn hơn hẳn mọi thành phần khác để đọc được từ vài mét; trung bình, cao nhất, thấp nhất và lịch sử đứng sau về kích thước. Bức tranh có bản ngày cho phòng sáng và bản đêm cho phòng tối, cùng bố cục và cùng vai trò màu.\n\nHệ thống này từ chối hai khuôn mẫu quen thuộc: dashboard nền tối với đồng hồ kim, và layout gồm hai thẻ số liệu đi kèm hai biểu đồ.",
+    "keyCharacteristics": [
+      "Cảnh tràn toàn màn hình; không có thẻ (card) trên màn hình chính.",
+      "Sáu vai trò màu của cảnh, hai bản ngày và đêm.",
+      "Một họ chữ duy nhất là Bricolage Grotesque, chữ số có độ rộng đều.",
+      "Mỗi số đo có dải riêng, đường lưới riêng và nhãn trục riêng.",
+      "Hình vẽ thể hiện cả tình trạng dữ liệu: số đo cũ, khoảng không có số đo, thời điểm đang xem."
+    ],
+    "rules": [
+      {
+        "name": "The Two Editions Rule",
+        "body": "Bản ngày và bản đêm dùng chung một bộ màu của cảnh: cùng tên, cùng vai trò, chỉ khác giá trị. Component gọi tên màu (`fill-ridge`, `hsl(var(--ink))`) và không viết nhánh riêng cho bản đêm.",
+        "section": "colors"
+      },
+      {
+        "name": "The Meaning Before Decoration Rule",
+        "body": "San hô nghĩa là nhiệt độ, xanh nước nghĩa là độ ẩm, vàng nghĩa là thời điểm đang được chỉ tới. Không dùng các màu này cho nút hoặc trạng thái không liên quan.",
+        "section": "colors"
+      },
+      {
+        "name": "The Across The Room Rule",
+        "body": "Nhiệt độ hiện tại là chữ lớn nhất màn hình, độ ẩm hiện tại đứng thứ hai. Kích thước hai số này tính theo viewport, không theo thang rem cố định.",
+        "section": "typography"
+      },
+      {
+        "name": "The Local Number Rule",
+        "body": "Số, giờ và ngày đi qua `useCopy()` để theo định dạng ngôn ngữ đang chọn (30.0 ở tiếng Anh, 30,0 ở tiếng Việt). Không tự ghép chuỗi định dạng trong component.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Ink Rule",
+        "body": "Mỗi bề mặt là một màu phẳng với mép sắc. Không thêm bóng đổ, chuyển sắc, hiệu ứng mờ hay viền phát sáng để tạo chiều sâu.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do giữ nhiệt độ hiện tại là chữ lớn nhất màn hình ở mọi kích thước.",
+      "Do thể hiện số đo cũ bằng nhiều dấu hiệu cùng lúc: opacity 0.6, mặt trời lặn, biểu tượng, chữ trạng thái và thời gian.",
+      "Do cho mỗi số đo một dải riêng với đường lưới và nhãn trục riêng.",
+      "Do cắt bỏ khoảng không có số đo và ghi nhãn khi đủ chỗ.",
+      "Do dùng tên màu của cảnh để cả bản ngày và bản đêm cùng đúng.",
+      "Do giữ vùng bấm tối thiểu 44px và viền focus 3px.",
+      "Do kiểm tra bố cục với cả tiếng Anh và tiếng Việt, vì nhãn tiếng Việt thường dài hơn."
+    ],
+    "donts": [
+      "Don't nối hai đầu của một khoảng không có số đo, dù bằng đường thẳng hay nét đứt.",
+      "Don't gán dữ liệu hay đường lưới nhiệt độ cho chân núi, hoặc để nó lặp lại chi tiết của đường núi như một chuỗi số đo thứ hai.",
+      "Don't vẽ số đo dưới cột nhãn trục.",
+      "Don't để mặt trời đứng ở \"Now\" khi số đo gần nhất đã cũ.",
+      "Don't đặt nhiệt độ và độ ẩm chung một trục giá trị.",
+      "Don't thêm bóng đổ, chuyển sắc hoặc thẻ lên màn hình chính.",
+      "Don't thêm nút chưa có chức năng.",
+      "Don't dùng font Test Tiempos hoặc các style `.prose` cho giao diện này."
+    ]
+  }
+}

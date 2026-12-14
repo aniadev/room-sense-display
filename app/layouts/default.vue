@@ -1,20 +1,17 @@
 <script lang="ts" setup>
 	useHead({
-		title: 'Room Sense Display',
 		meta: [
 			{
 				name: 'description',
-				content:
-					'Room Sense Display - A comprehensive solution for monitoring and managing room occupancy and environmental conditions.'
-			}
+				content: 'Current temperature and humidity of one room, and how they changed over the day, week and month.'
+			},
+			{ name: 'viewport', content: 'width=device-width, initial-scale=1, viewport-fit=cover' }
 		]
 	})
 </script>
 
 <template>
-	<div class="min-h-[100svh] min-w-[100svw]">
+	<main>
 		<slot />
-	</div>
+	</main>
 </template>
-
-<style lang="scss" scoped></style>

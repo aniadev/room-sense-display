@@ -1,0 +1,2 @@
+# pnpm 11 reads this setting here; the one in .npmrc is ignored.
+shamefullyHoist: true

@@ -20,6 +20,11 @@ export default {
 	theme: {
     	extend: {
     		fontFamily: {
+    			sans: [
+    				'"Bricolage Grotesque"',
+    				'system-ui',
+    				'sans-serif'
+    			],
     			mono: [
     				'jetbrains',
     				'monospace'
@@ -131,6 +136,17 @@ export default {
     				'800': '#1D2939',
     				'900': '#1E2329'
     			},
+    			sky: 'hsl(var(--sky))',
+    			ridge: 'hsl(var(--ridge))',
+    			foothill: 'hsl(var(--foothill))',
+    			water: {
+    				DEFAULT: 'hsl(var(--water))',
+    				foreground: 'hsl(var(--on-water))',
+    				muted: 'hsl(var(--on-water-muted))'
+    			},
+    			sun: 'hsl(var(--sun))',
+    			marker: 'hsl(var(--marker))',
+    			ink: 'hsl(var(--ink))',
     			background: 'hsl(var(--background))',
     			foreground: 'hsl(var(--foreground))',
     			card: {
