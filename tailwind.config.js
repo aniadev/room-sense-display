@@ -28,18 +28,6 @@ export default {
     			mono: [
     				'jetbrains',
     				'monospace'
-    			],
-    			tiemposFine: [
-    				'TestTiemposFine',
-    				'serif'
-    			],
-    			tiemposHeadline: [
-    				'TestTiemposHeadline',
-    				'serif'
-    			],
-    			tiemposText: [
-    				'TestTiemposText',
-    				'serif'
     			]
     		},
     		colors: {

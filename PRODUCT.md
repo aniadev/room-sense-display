@@ -42,7 +42,6 @@ Room Sense Display hiển thị nhiệt độ và độ ẩm của một phòng.
 ## Evidence on Hand
 
 - Số đo thật đến từ channel ThingSpeak. Dữ liệu giả của giao diện cũ không phải số đo thật và không được dùng lại.
-- Bộ font Test Tiempos trong `app/assets/fonts/TestTiempos/` có giấy phép "Free for Personal Use", không phải giấy phép thương mại.
 - Không có lời chứng thực, số liệu người dùng hay logo. Không được tự tạo.
 
 ## Product Principles

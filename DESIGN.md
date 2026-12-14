@@ -305,7 +305,7 @@ Chuyển động chỉ dùng để thể hiện thay đổi trạng thái. Núi 
 
 Các component shadcn trong `app/components/ui` có từ trước và không được màn hình này dùng. Chúng chỉ nhận token màu và `--radius`, nên hình thức của chúng không phải chuẩn tham chiếu cho màn hình mới.
 
-Hai phần còn lại trong repo không thuộc hệ thống: font Test Tiempos (giấy phép cho mục đích cá nhân, không được màn hình này dùng) và các style `.prose`, `.code-group`, `.api-method`, `.interactive-example` dành cho trang tài liệu trong `tailwind.css`.
+Một phần khác trong repo cũng không thuộc hệ thống: các style `.prose`, `.code-group`, `.api-method`, `.interactive-example` dành cho trang tài liệu trong `tailwind.css`.
 
 ## Do's and Don'ts
 
@@ -328,4 +328,4 @@ Hai phần còn lại trong repo không thuộc hệ thống: font Test Tiempos 
 - **Don't** đặt nhiệt độ và độ ẩm chung một trục giá trị.
 - **Don't** thêm bóng đổ, chuyển sắc hoặc thẻ lên màn hình chính.
 - **Don't** thêm nút chưa có chức năng.
-- **Don't** dùng font Test Tiempos hoặc các style `.prose` cho giao diện này.
+- **Don't** dùng các style `.prose` cho giao diện này.

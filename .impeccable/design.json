@@ -592,7 +592,7 @@
       "Don't đặt nhiệt độ và độ ẩm chung một trục giá trị.",
       "Don't thêm bóng đổ, chuyển sắc hoặc thẻ lên màn hình chính.",
       "Don't thêm nút chưa có chức năng.",
-      "Don't dùng font Test Tiempos hoặc các style `.prose` cho giao diện này."
+      "Don't dùng các style `.prose` cho giao diện này."
     ]
   }
 }
