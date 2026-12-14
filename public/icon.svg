@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- The landscape print in miniature: sky, sun, warm ridge, water. Full bleed, so masks can crop it. -->
+  <rect width="512" height="512" fill="#bfe3ee"/>
+  <circle cx="324" cy="196" r="78" fill="#ffd53d"/>
+  <path d="M0 270C50 270 82 176 144 176S222 300 284 300S346 212 390 212S462 262 512 262V512H0Z" fill="#ea5848"/>
+  <path d="M0 340C110 320 170 362 270 362S420 322 512 330V512H0Z" fill="#c43b4b"/>
+  <path d="M0 392C62 392 94 352 156 352S246 398 318 398S440 368 512 368V512H0Z" fill="#1f4098"/>
+</svg>

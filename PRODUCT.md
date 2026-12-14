@@ -26,8 +26,10 @@ Room Sense Display hiển thị nhiệt độ và độ ẩm của một phòng.
 - Channel có tên SHT31, field1 là nhiệt độ, field2 là độ ẩm, khoảng 20 giây một bản ghi. Mỗi yêu cầu chỉ đọc tối đa 8.000 bản ghi, kể cả khi lấy trung bình, nên các khoảng dài được tải theo từng ngày.
 - ThingSpeak không cung cấp trạng thái kết nối của cảm biến; trạng thái này được suy ra từ thời điểm của số đo gần nhất.
 - Giao diện song ngữ Anh và Việt, mặc định tiếng Anh.
+- Cài đặt được lên điện thoại và tablet dưới dạng PWA. Service worker chỉ cache file tĩnh, không cache số đo; khi mất mạng, app không mở được trang mới.
 - Chỉ giữ các nút có chức năng. Nút thông tin mở bảng chi tiết cảm biến; các nút menu, thông báo, thêm thiết bị và mở rộng đã được bỏ.
 - Stack hiện có: Nuxt 4, Vue 3, Tailwind CSS 3, shadcn-vue, ECharts, Pinia.
+- Deploy lên Cloudflare Workers bằng `pnpm deploy:cf`. Channel ID và Read API Key là secret của Worker.
 
 ### Chưa quyết định
 
